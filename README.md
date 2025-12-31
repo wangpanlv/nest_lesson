@@ -122,3 +122,5 @@ target 的取值规则：
 权限校验；
 数据校验；
 类 / 方法的扩展。
+
+git branch --show-current && git checkout -b lesson002 || git checkout lesson002 && git add -A && git commit -m "lesson002: 提交全部代码" && git push -u origin lesson002
